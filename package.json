@@ -1,0 +1,13 @@
+{
+  "name": "tokenmap",
+  "version": "0.1.0",
+  "description": "See where your LLM context goes: an interactive token treemap for any codebase, 100% in the browser.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve -l 5173 .",
+    "test": "node --test test/"
+  },
+  "keywords": ["llm", "tokens", "treemap", "context-window", "prompt", "claude", "gpt", "codebase", "visualization"],
+  "license": "MIT"
+}
